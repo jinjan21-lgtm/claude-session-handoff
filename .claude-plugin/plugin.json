@@ -1,0 +1,22 @@
+{
+  "name": "session-handoff",
+  "version": "6.3.0",
+  "description": "Cross-session project context handoff protocol for Claude Code. Maintains PLAN / WORKLOG / REMAINING / LESSONS docs so a fresh session can recover full context in seconds.",
+  "author": {
+    "name": "jinjan21",
+    "email": "jinjan21@gmail.com"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/jinjan21-lgtm/claude-session-handoff",
+  "homepage": "https://github.com/jinjan21-lgtm/claude-session-handoff",
+  "keywords": [
+    "claude-code",
+    "skill",
+    "session",
+    "handoff",
+    "context",
+    "worklog",
+    "documentation",
+    "productivity"
+  ]
+}
